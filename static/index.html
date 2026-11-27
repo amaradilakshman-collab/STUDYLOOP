@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>StudyLoop — Study together, share notes, ace semesters</title>
+<meta name="description" content="Peer study groups and a shared vault of notes and PYQs. Open to every student." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css" />
+<script src="/js/common.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <span class="eyebrow">Peer learning, made simple</span>
+    <h1>Study <em>together.</em><br>Pass with room to spare.</h1>
+    <p class="hero-sub">Find a study circle for any subject, swap notes and past papers, and keep your semester on track — with people who are actually in your course.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg" href="/login?mode=signup" id="cta-join">Create a free account</a>
+      <a class="btn btn-ghost btn-lg" href="/groups">Browse study groups</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong id="stat-groups">–</strong><span>Study circles</span></div>
+      <div class="stat"><strong id="stat-resources">–</strong><span>Notes &amp; PYQs</span></div>
+      <div class="stat"><strong id="stat-students">–</strong><span>Students</span></div>
+    </div>
+  </div>
+  <aside class="notebook" aria-label="Example week">
+    <h3>This week on StudyLoop</h3>
+    <div class="note-item"><span class="tick">✓</span><div><b>DSA &amp; CP Grind</b><small>Mon · Wed · Fri — Computer Center Lab 2</small></div></div>
+    <div class="note-item"><span class="tick">✓</span><div><b>End-sem PYQ archive uploaded</b><small>CS201 · 2022–2025 with solutions</small></div></div>
+    <div class="note-item"><span class="tick">✓</span><div><b>New: Deep Learning circle</b><small>Tue · Thu 7 PM — Academic Block 204</small></div></div>
+    <div class="note-item"><span class="tick">＋</span><div><b>Your group could be next</b><small>Takes under a minute to start</small></div></div>
+  </aside>
+</div></section>
+
+<section class="section tint"><div class="container">
+  <div class="section-head"><div><h2>Everything for exam season</h2><p>Three simple tools, no clutter.</p></div></div>
+  <div class="grid-3">
+    <div class="card"><div class="feature-icon">👥</div><h3>Study groups</h3><p>Join a circle by subject code, branch and schedule — or start your own and let others find you.</p></div>
+    <div class="card"><div class="feature-icon g">📚</div><h3>Resource vault</h3><p>Notes, PYQs, slides and cheatsheets shared by peers. Upvote the best ones so they rise to the top.</p></div>
+    <div class="card"><div class="feature-icon b">🔐</div><h3>Simple sign-in</h3><p>Use any email you like — Gmail, Outlook, college mail. No special domain, no waiting for approval.</p></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><h2>Newest study circles</h2><p>Fresh groups looking for members.</p></div><a class="btn btn-ghost" href="/groups">See all groups →</a></div>
+  <div class="grid-3" id="home-groups"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+</div></section>
+
+<section class="section tint"><div class="container">
+  <div class="section-head"><div><h2>Latest from the vault</h2><p>Recently shared by students like you.</p></div><a class="btn btn-ghost" href="/resources">Open the vault →</a></div>
+  <div class="grid-3" id="home-resources"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><h2>How it works</h2></div></div>
+  <div class="steps">
+    <div class="step"><h3>Sign up</h3><p>Create an account with any email address and a password.</p></div>
+    <div class="step"><h3>Find or start a group</h3><p>Search by subject code or branch, or publish your own session.</p></div>
+    <div class="step"><h3>Share &amp; level up</h3><p>Upload notes, upvote the useful ones, and help the next batch.</p></div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="cta-band"><div><h2>Ready to stop studying alone?</h2><p>It's free, and it takes about 30 seconds.</p></div>
+  <a class="btn btn-primary btn-lg" href="/login?mode=signup">Get started</a></div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<script>SL.renderChrome('/');</script>
+<script src="/js/home.js"></script>
+</body>
+</html>

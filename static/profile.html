@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your profile — StudyLoop</title>
+<meta name="description" content="Manage your StudyLoop profile, groups and uploads." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css" />
+<script src="/js/common.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="container">
+  <div class="page-head"><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Your profile</h1></div>
+  <div class="profile-grid">
+    <div style="display:grid;gap:20px">
+      <section class="card">
+        <div class="profile-top" id="who"></div>
+        <div class="mini-stats"><div><strong id="n-groups">0</strong><span>Groups joined</span></div><div><strong id="n-res">0</strong><span>Resources shared</span></div></div>
+        <form id="profile-form">
+          <div class="field"><label for="p-name">Name</label><input id="p-name" required maxlength="80" /></div>
+          <div class="row">
+            <div class="field"><label for="p-branch">Branch</label><select id="p-branch"><option value="">Other</option><option>CS</option><option>IT</option><option>AI</option><option>CSB</option></select></div>
+            <div class="field"><label for="p-batch">Batch</label><select id="p-batch"><option value="">—</option><option>2029</option><option>2028</option><option>2027</option><option>2026</option><option>2025</option></select></div>
+          </div>
+          <button class="btn btn-dark btn-block" type="submit">Save profile</button>
+          <p class="form-msg" id="p-msg"></p>
+        </form>
+      </section>
+      <section class="card">
+        <h3>Change password</h3>
+        <form id="pw-form">
+          <div class="field"><label for="cp-old">Current password</label><input id="cp-old" type="password" autocomplete="current-password" required /></div>
+          <div class="field"><label for="cp-new">New password</label><input id="cp-new" type="password" autocomplete="new-password" minlength="8" required /></div>
+          <button class="btn btn-ghost btn-block" type="submit">Update password</button>
+          <p class="form-msg" id="cp-msg"></p>
+        </form>
+        <button class="btn btn-danger btn-block" id="signout">Sign out</button>
+      </section>
+    </div>
+    <div style="display:grid;gap:28px">
+      <section><h2 style="font-size:1.6rem;margin-bottom:14px">My study groups</h2><div class="list" id="my-groups"></div></section>
+      <section><h2 style="font-size:1.6rem;margin-bottom:14px">My uploads</h2><div class="list" id="my-res"></div></section>
+    </div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script>SL.renderChrome('');</script>
+<script src="/js/profile.js"></script>
+</body>
+</html>

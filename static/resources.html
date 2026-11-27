@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resource Vault — StudyLoop</title>
+<meta name="description" content="Notes, PYQs, slides and cheatsheets shared by students." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css" />
+<script src="/js/common.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="container">
+  <div class="page-head"><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Resource vault</h1><p>Notes, past papers, slides and cheatsheets — upvote what helped you.</p></div>
+  <div class="toolbar">
+    <input class="search" id="q" type="search" placeholder="Search title or subject code…" aria-label="Search resources" />
+    <select class="search" id="sort" style="width:auto" aria-label="Sort"><option value="new">Newest</option><option value="top">Most upvoted</option></select>
+    <button class="btn btn-primary spacer" id="new-res">+ Share a resource</button>
+  </div>
+  <div class="chips" id="type-chips" style="margin-bottom:22px">
+    <button class="chip on" data-type="">All</button><button class="chip" data-type="Notes">Notes</button><button class="chip" data-type="PYQs">PYQs</button><button class="chip" data-type="Slides">Slides</button><button class="chip" data-type="Cheatsheet">Cheatsheets</button>
+  </div>
+  <div class="grid-3" id="grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+</main>
+
+<dialog id="res-dialog">
+  <h3>Share a resource</h3><p class="sub">Link to a Drive folder, GitHub repo, PDF or any public page.</p>
+  <form id="res-form">
+    <div class="field"><label for="r-title">Title</label><input id="r-title" required maxlength="120" placeholder="e.g. DBMS unit 3 handwritten notes" /></div>
+    <div class="row">
+      <div class="field"><label for="r-code">Subject code</label><input id="r-code" required maxlength="20" placeholder="IT205" /></div>
+      <div class="field"><label for="r-type">Type</label><select id="r-type"><option>Notes</option><option>PYQs</option><option>Slides</option><option>Cheatsheet</option></select></div>
+    </div>
+    <div class="field"><label for="r-link">Link</label><input id="r-link" type="url" required maxlength="300" placeholder="https://drive.google.com/…" /></div>
+    <p class="form-msg" id="r-msg"></p>
+    <div class="dialog-actions"><button type="button" class="btn btn-ghost" data-close="res-dialog">Cancel</button><button class="btn btn-primary" type="submit">Share</button></div>
+  </form>
+</dialog>
+<footer id="site-footer"></footer>
+<script>SL.renderChrome('/resources');</script>
+<script src="/js/resources.js"></script>
+</body>
+</html>

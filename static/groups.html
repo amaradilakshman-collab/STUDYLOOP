@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Study Groups — StudyLoop</title>
+<meta name="description" content="Find or start a peer study group by subject, branch and schedule." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css" />
+<script src="/js/common.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="container">
+  <div class="page-head"><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Study groups</h1><p>Join a peer circle for course prep, coding sprints or project work.</p></div>
+  <div class="toolbar">
+    <input class="search" id="q" type="search" placeholder="Search subject code, topic or person…" aria-label="Search groups" />
+    <select class="search" id="branch" style="width:auto" aria-label="Branch"><option value="ALL">All branches</option><option>CS</option><option>IT</option><option>AI</option><option>CSB</option></select>
+    <select class="search" id="sort" style="width:auto" aria-label="Sort"><option value="new">Newest</option><option value="pop">Most members</option></select>
+    <div class="chips" id="mine-chips"><button class="chip on" data-view="all">All</button><button class="chip" data-view="mine">My groups</button></div>
+    <button class="btn btn-primary spacer" id="new-group">+ Start a group</button>
+  </div>
+  <div class="grid-3" id="grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+</main>
+
+<dialog id="group-dialog">
+  <h3>Start a study group</h3><p class="sub">Tell people what you'll study and when.</p>
+  <form id="group-form">
+    <div class="field"><label for="g-title">Title</label><input id="g-title" required maxlength="100" placeholder="e.g. Operating Systems revision circle" /></div>
+    <div class="row">
+      <div class="field"><label for="g-code">Subject code</label><input id="g-code" required maxlength="20" placeholder="CS204" /></div>
+      <div class="field"><label for="g-branch">Branch</label><select id="g-branch"><option>ALL</option><option>CS</option><option>IT</option><option>AI</option><option>CSB</option></select></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="g-sched">Schedule</label><input id="g-sched" maxlength="100" placeholder="Sat · 4 PM" /></div>
+      <div class="field"><label for="g-loc">Location</label><input id="g-loc" maxlength="100" placeholder="Library / Discord" /></div>
+    </div>
+    <div class="field"><label for="g-desc">Description</label><textarea id="g-desc" maxlength="1000" placeholder="What will you cover?"></textarea></div>
+    <p class="form-msg" id="g-msg"></p>
+    <div class="dialog-actions"><button type="button" class="btn btn-ghost" data-close="group-dialog">Cancel</button><button class="btn btn-primary" type="submit">Publish group</button></div>
+  </form>
+</dialog>
+<footer id="site-footer"></footer>
+<script>SL.renderChrome('/groups');</script>
+<script src="/js/groups.js"></script>
+</body>
+</html>

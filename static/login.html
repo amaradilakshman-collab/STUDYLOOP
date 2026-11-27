@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign in — StudyLoop</title>
+<meta name="description" content="Sign in or create a free StudyLoop account with any email." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css" />
+<script src="/js/common.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="auth-wrap">
+  <section class="auth-side">
+    <h2>Welcome to the <em>loop.</em></h2>
+    <ul>
+      <li>✅ <span>Works with <b>any email</b> — Gmail, Outlook, Yahoo, college or work.</span></li>
+      <li>✅ <span>Join groups, upvote notes and share your own.</span></li>
+      <li>✅ <span>Free, with no verification queue.</span></li>
+    </ul>
+  </section>
+  <section class="auth-form"><div class="auth-card">
+    <div class="tabs" role="tablist"><button class="tab on" id="tab-in" role="tab" type="button">Sign in</button><button class="tab" id="tab-up" role="tab" type="button">Create account</button></div>
+
+    <form id="signin-form" novalidate>
+      <div class="field"><label for="si-email">Email</label><input id="si-email" type="email" autocomplete="email" required placeholder="you@example.com" /></div>
+      <div class="field"><label for="si-pw">Password</label><div class="pw-wrap"><input id="si-pw" type="password" autocomplete="current-password" required /><button type="button" class="pw-toggle" data-for="si-pw">Show</button></div></div>
+      <button class="btn btn-primary btn-block btn-lg" type="submit">Sign in</button>
+      <p class="form-msg" id="si-msg" role="alert"></p>
+    </form>
+
+    <form id="signup-form" class="hidden" novalidate>
+      <div class="field"><label for="su-name">Full name</label><input id="su-name" autocomplete="name" required maxlength="80" placeholder="Your name" /></div>
+      <div class="field"><label for="su-email">Email</label><input id="su-email" type="email" autocomplete="email" required placeholder="you@example.com" /><span class="hint">Any email works. Campus (@iiitl.ac.in) addresses get a campus badge.</span></div>
+      <div class="row">
+        <div class="field"><label for="su-branch">Branch</label><select id="su-branch"><option value="">Not a student / other</option><option>CS</option><option>IT</option><option>AI</option><option>CSB</option></select></div>
+        <div class="field"><label for="su-batch">Batch</label><select id="su-batch"><option value="">—</option><option>2029</option><option>2028</option><option selected>2027</option><option>2026</option><option>2025</option></select></div>
+      </div>
+      <div class="field"><label for="su-pw">Password</label><div class="pw-wrap"><input id="su-pw" type="password" autocomplete="new-password" required minlength="8" /><button type="button" class="pw-toggle" data-for="su-pw">Show</button></div><div class="meter"><span id="meter"></span></div><span class="hint" id="pw-hint">At least 8 characters.</span></div>
+      <button class="btn btn-primary btn-block btn-lg" type="submit">Create account</button>
+      <p class="form-msg" id="su-msg" role="alert"></p>
+    </form>
+  </div></section>
+</main>
+<footer id="site-footer"></footer>
+<script>SL.renderChrome('');</script>
+<script src="/js/login.js"></script>
+</body>
+</html>
